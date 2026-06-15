@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "ua-parser-js": "^0.7.19",
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "expo-module-scripts": "^1.0.0"
